@@ -1,0 +1,1 @@
+Icon made by Freepik from www.flaticon.com ([source](http://www.flaticon.com/free-icon/css-file-format-symbol_29088))
