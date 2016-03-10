@@ -1,0 +1,2 @@
+No data is currently collected by the application.  
+Should this change in the future, a detailed privacy policy will be provided.  Be assured that any data in our possession is encrypted, securized and never shared with anyone.
